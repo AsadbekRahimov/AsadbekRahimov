@@ -79,6 +79,14 @@ Exploring advanced information security concepts, modern vibe engineering princi
 </p>
 
 <p align="center">
+  <img src="https://github-trophies.vercel.app/?username=AsadbekRahimov&theme=radical&column=6&margin-w=8&margin-h=8" alt="GitHub Trophies" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph-sigma.vercel.app/graph?username=AsadbekRahimov&bg_color=141321&color=fe428e&line=f8d847&point=a9fef7&area=true&area_color=fe428e&hide_border=true&custom_title=Contribution%20Graph" alt="Activity Graph" width="100%" />
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=AsadbekRahimov&color=ff79c6&style=flat-square&label=Profile+views" alt="Profile views" />
 </p>
 
