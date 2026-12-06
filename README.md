@@ -65,9 +65,22 @@ Exploring advanced information security concepts, modern vibe engineering princi
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AsadbekRahimovFirst&show_icons=true&theme=radical)
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AsadbekRahimov&theme=radical" alt="Profile Details" width="100%" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AsadbekRahimovFirst&layout=compact&theme=radical)
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AsadbekRahimov&theme=radical" alt="GitHub Stats" height="180" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AsadbekRahimov&theme=radical" alt="Top Languages" height="180" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=AsadbekRahimov&theme=radical&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=AsadbekRahimov&color=ff79c6&style=flat-square&label=Profile+views" alt="Profile views" />
+</p>
 
 ---
 
